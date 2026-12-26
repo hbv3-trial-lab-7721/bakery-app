@@ -1,0 +1,12 @@
+queue_rules:
+  - name: default
+commands_restrictions:
+  backport:
+    conditions:
+      - sender-permission >= admin
+  copy:
+    conditions:
+      - sender-permission >= admin
+  queue:
+    conditions:
+      - sender-permission >= admin
