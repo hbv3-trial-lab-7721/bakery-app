@@ -10,3 +10,6 @@ commands_restrictions:
   queue:
     conditions:
       - sender-permission >= admin
+  requeue:
+    conditions:
+      - sender-permission >= admin
